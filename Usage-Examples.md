@@ -7,7 +7,7 @@ Here are a few examples of how to use the menu library.
 This example creates a simple menu with a list of items that spans multiple pages.
 
 ```java
-import moe.vwinter.utils.menu.MenuBuilder;
+import club.catmc.utils.menu.MenuBuilder;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
@@ -37,7 +37,7 @@ public class MenuExamples {
 This example shows how to create a confirmation dialog with confirm and cancel actions.
 
 ```java
-import moe.vwinter.utils.menu.MenuBuilder;
+import club.catmc.utils.menu.MenuBuilder;
 import org.bukkit.entity.Player;
 
 public class MenuExamples {
@@ -63,7 +63,7 @@ public class MenuExamples {
 This example demonstrates how to get text input from a player using a sign.
 
 ```java
-import moe.vwinter.utils.menu.SignInputMenu;
+import club.catmc.utils.menu.SignInputMenu;
 import org.bukkit.entity.Player;
 
 public class MenuExamples {
@@ -85,8 +85,8 @@ public class MenuExamples {
 This example demonstrates a paginated menu where each item has a specific click action.
 
 ```java
-import moe.vwinter.utils.menu.MenuBuilder;
-import moe.vwinter.utils.menu.MenuItem;
+import club.catmc.utils.menu.MenuBuilder;
+import club.catmc.utils.menu.MenuItem;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
@@ -121,7 +121,7 @@ public class MenuExamples {
 This example shows how to get text input from a player using an anvil interface.
 
 ```java
-import moe.vwinter.utils.menu.AnvilInputMenu;
+import club.catmc.utils.menu.AnvilInputMenu;
 import org.bukkit.entity.Player;
 
 public class MenuExamples {

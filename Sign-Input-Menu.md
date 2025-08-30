@@ -25,7 +25,7 @@ SignInputMenu.create(
 ## Example
 
 ```java
-import moe.vwinter.utils.menu.SignInputMenu;
+import club.catmc.utils.menu.SignInputMenu;
 import org.bukkit.entity.Player;
 
 public class MenuExamples {

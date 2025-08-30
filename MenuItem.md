@@ -45,8 +45,8 @@ The `MenuItem` class also provides static factory methods for common menu items:
 ## Example
 
 ```java
-import moe.vwinter.utils.menu.MenuBuilder;
-import moe.vwinter.utils.menu.MenuItem;
+import club.catmc.utils.menu.MenuBuilder;
+import club.catmc.utils.menu.MenuItem;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 

@@ -34,7 +34,7 @@ The `MenuBuilder` also provides static factory methods for common menu types:
 ## Example
 
 ```java
-import moe.vwinter.utils.menu.MenuBuilder;
+import club.catmc.utils.menu.MenuBuilder;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;

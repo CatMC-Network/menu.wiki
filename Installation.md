@@ -24,7 +24,7 @@ Then, add the dependency:
 ```xml
 <dependencies>
     <dependency>
-        <groupId>moe.vwinter.utils</groupId>
+        <groupId>club.catmc.utils</groupId>
         <artifactId>menu</artifactId>
         <version>0.2</version>
     </dependency>
@@ -44,7 +44,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'moe.vwinter.utils:menu:0.2'
+    implementation 'club.catmc.utils:menu:0.2'
 }
 ```
 
@@ -57,5 +57,5 @@ repositories {
 }
 
 dependencies {
-    implementation("moe.vwinter.utils:menu:0.2")
+    implementation("club.catmc.utils:menu:0.2")
 }

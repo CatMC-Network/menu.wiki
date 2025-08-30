@@ -21,7 +21,7 @@ AnvilInputMenu.create(player, "Enter your name", name -> {
 ## Example
 
 ```java
-import moe.vwinter.utils.menu.AnvilInputMenu;
+import club.catmc.utils.menu.AnvilInputMenu;
 import org.bukkit.entity.Player;
 
 public class MenuExamples {
