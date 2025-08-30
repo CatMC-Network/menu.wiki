@@ -10,7 +10,3 @@ This wiki provides detailed documentation for the Menu library, a powerful and f
 *   **[[MenuItem|MenuItem]]**: Discover how to create and customize the items that populate your menus.
 *   **[[AnvilInputMenu|Anvil-Input-Menu]]**: See how to get text input from players using an anvil interface.
 *   **[[SignInputMenu|Sign-Input-Menu]]**: Find out how to get text input from players using a sign.
-
-## Getting Started
-
-If you haven't already, please see the main project [README.md](https://github.com/CatMC-Network/menu/blob/main/README.md) for installation instructions.
