@@ -5,6 +5,7 @@ This wiki provides detailed documentation for the Menu library, a powerful and f
 ## Navigation
 
 *   **[[Installation|Installation]]**: Find out how to add the library to your project.
+*   **[[Usage Examples|Usage-Examples]]**: See practical examples of how to use the library.
 *   **[[MenuBuilder|MenuBuilder]]**: Learn how to create and configure paginated menus with a fluent and intuitive builder.
 *   **[[MenuItem|MenuItem]]**: Discover how to create and customize the items that populate your menus.
 *   **[[AnvilInputMenu|Anvil-Input-Menu]]**: See how to get text input from players using an anvil interface.
