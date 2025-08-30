@@ -26,7 +26,7 @@ Then, add the dependency:
     <dependency>
         <groupId>club.catmc.utils</groupId>
         <artifactId>menu</artifactId>
-        <version>0.2</version>
+        <version>0.3</version>
     </dependency>
 </dependencies>
 ```
@@ -44,7 +44,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'club.catmc.utils:menu:0.2'
+    implementation 'club.catmc.utils:menu:0.3'
 }
 ```
 
@@ -57,5 +57,5 @@ repositories {
 }
 
 dependencies {
-    implementation("club.catmc.utils:menu:0.2")
+    implementation("club.catmc.utils:menu:0.3")
 }
